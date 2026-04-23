@@ -1,0 +1,6 @@
+name: FreedomKits
+version: '${version}'
+
+main: com.Kqirill.freedomKits.FreedomKits
+api-version: '1.21.4'
+load: POSTWORLD
