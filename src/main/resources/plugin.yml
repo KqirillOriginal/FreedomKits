@@ -4,3 +4,8 @@ version: '${version}'
 main: com.Kqirill.freedomKits.FreedomKits
 api-version: '1.21.4'
 load: POSTWORLD
+commands:
+    kit:
+        description: Main command for FreedomKits plugin.
+        usage: /kit <kitname>
+        permission: op
